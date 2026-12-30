@@ -7,3 +7,13 @@
 
 
 <p align="center">${\textsf{\color{#FFB6C1}Often offtab or afk , C+h unless name says so}}$
+
+<Nominations>
+<summary>Click to expand list</summary>
+
+* Item 1
+* Item 2
+* Item 3
+* Item 4
+
+</details>
