@@ -10,7 +10,7 @@
 
 <details>
 <summary>Nominations</summary>
+<img width="890" height="68" alt="image" src="https://github.com/user-attachments/assets/fbb8f4d7-d099-4f2f-a65d-4011769f181f" />
 
-Your hidden content goes here. You can include **Markdown**, lists, or code blocks—just make sure to leave a blank line after the closing `</summary>` tag so GitHub renders the Markdown properly.
 
 </details>
