@@ -9,7 +9,8 @@
 <p align="center">${\textsf{\color{#FFB6C1}Often offtab or afk , C+h unless name says so}}$
 
 <Nominations>
-<p align="center"><a<summary>Nominations</summary>
+
+  <p align="center"><a<summary>Nominations</summary>
 
 Your hidden content goes here. You can include **Markdown**, lists, or code blocks—just make sure to leave a blank line after the closing `</summary>` tag so GitHub renders the Markdown properly.
 
